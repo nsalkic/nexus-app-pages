@@ -10,7 +10,7 @@
 //  - keeps only the small offline page in Cache Storage, shown when there is no connection,
 //  - on taking over from any older worker (Godot's cache-first one or an older NEXUS build), deletes its
 //    caches and reloads open pages once, so a tab left open across a release moves to the new build.
-const CACHE_VERSION = '1797119764|4207915';
+const CACHE_VERSION = '1797122960|4121789';
 const CACHE_PREFIX = 'NEXUS-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 const OFFLINE_URL = 'index.offline.html';
